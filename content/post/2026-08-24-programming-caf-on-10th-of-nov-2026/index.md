@@ -2,7 +2,7 @@
 title: Programming Café on 10th of November 2026
 author: Package Build
 slug: programming-caf-on-10th-of-nov-2026
-categories: [news]
+categories: [archive]
 tags: []
 banner: /images/icon.jpg
 summary: "Back to Basics: Refresh Your Python Skills"
