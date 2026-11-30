@@ -1,11 +1,11 @@
 ---
 title: Programming Cafe on 8th June 2027
 author: Package Build
-date: '2026-11-30'
 slug: programming-cafe-on-8th-june-2027
-categories:
-  - news
+categories: [news]
 tags: []
+banner: /images/icon.jpg
+summary: "Next Programming Cafe scheduled!"
 weight: 5
 ---
 <img src= "/programming-cafe/images/icon_space.jpg" style = "width:20%;height:20%">

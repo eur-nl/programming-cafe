@@ -1,11 +1,11 @@
 ---
 title: Programming Cafe on 2nd February 2027
 author: Package Build
-date: '2026-11-30'
 slug: programming-caf-on-2nd-feb-2027
-categories:
-  - news
+categories: [news]
 tags: []
+banner: /images/icon.jpg
+summary: "Next Programming Cafe scheduled!"
 weight: 2
 ---
 
