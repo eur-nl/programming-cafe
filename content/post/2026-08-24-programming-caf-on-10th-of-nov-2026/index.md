@@ -6,7 +6,7 @@ categories: [news]
 tags: []
 banner: /images/icon.jpg
 summary: "Back to Basics: Refresh Your Python Skills"
-weight: 2
+weight: 110
 ---
 
 <img src= "/programming-cafe/images/icon_space.jpg" style = "width:20%;height:20%">

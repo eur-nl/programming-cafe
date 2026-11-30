@@ -6,7 +6,7 @@ categories: [news]
 tags: []
 banner: /images/icon.jpg
 summary: "FAIR Research Software"
-weight: 3
+weight: 1
 ---
 
 <img src= "/programming-cafe/images/icon_space.jpg" style = "width:20%;height:20%">
